@@ -1,10 +1,13 @@
 :root {
-  --bg-cream: #faf7f2;
-  --text-coffee: #2c1e16;
-  --accent-green: #2d5a27;
-  --muted-earth: #6b5b4d;
-  --card-bg: #ffffff;
-  --border-soft: #e6dfd5;
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --text: #1f1a17;
+  --muted: #6b5e55;
+  --accent: #3b2314;
+  --accent-hover: #52321e;
+  --highlight: #d97706;
+  --border: #e6dfd5;
+  --radius: 12px;
 }
 
 * {
@@ -14,40 +17,352 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: var(--bg-cream);
-  color: var(--text-coffee);
-  line-height: 1.6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.offer-banner {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.offer-code {
+  background: var(--highlight);
+  color: #fff;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  letter-spacing: 0.5px;
 }
 
 .navbar {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 1rem 1.5rem;
-  background-color: var(--card-bg);
-  border-bottom: 1px solid var(--border-soft);
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .brand {
-  font-weight: 700;
-  font-size: 1.25rem;
-  color: var(--accent-green);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.3px;
 }
 
 .nav-links {
   display: flex;
-  gap: 1.25rem;
+  gap: 16px;
 }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--text-coffee);
+  color: var(--text);
+  font-size: 0.9rem;
   font-weight: 500;
 }
 
 .main-content {
-  max-width: 1100px;
-  margin: 2rem auto;
-  padding: 0 1rem;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.product-switcher {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.switcher-btn {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.switcher-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.product-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--surface);
+  padding: 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.product-image-wrap {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #eee;
+  aspect-ratio: 4 / 3;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--highlight);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.pack-size {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.product-title {
+  font-size: 1.45rem;
+  line-height: 1.2;
+  margin: 4px 0 8px;
+}
+
+.product-tagline {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.stars {
+  color: #eab308;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.mrp {
+  text-decoration: line-through;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.discount-pill {
+  background: #dcfce7;
+  color: #166534;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.cta-row {
+  display: flex;
+  gap: 10px;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.qty-control button {
+  background: var(--bg);
+  border: none;
+  width: 36px;
+  height: 44px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.qty-control span {
+  width: 32px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.add-to-cart-btn {
+  flex: 1;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 16px;
+}
+
+.add-to-cart-btn:hover {
+  background: var(--accent-hover);
+}
+
+.section-block {
+  margin-top: 20px;
+  background: var(--surface);
+  padding: 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.section-block h2 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+}
+
+.benefits-grid,
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.benefit-card,
+.review-card {
+  background: var(--bg);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.benefit-card h3 {
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.benefit-card p,
+.ingredients-text,
+.review-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.serve-list {
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  background: var(--bg);
+  border: none;
+  padding: 12px;
+  text-align: left;
+  font-size: 0.92rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  background: var(--surface);
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.loading-state {
+  padding: 40px;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (min-width: 768px) {
+  .product-hero {
+    flex-direction: row;
+    align-items: center;
+    padding: 24px;
+    gap: 28px;
+  }
+
+  .product-image-wrap,
+  .product-info {
+    flex: 1;
+  }
+
+  .benefits-grid,
+  .reviews-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .two-col-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
 }

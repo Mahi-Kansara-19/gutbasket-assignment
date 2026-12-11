@@ -1,0 +1,68 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Velvety roasted hazelnut aroma meets 16-hour slow-steeped Arabica.",
+  "badge": "New",
+  "price": 570,
+  "mrp": 630,
+  "currency": "₹",
+  "rating": 4.9,
+  "reviewCount": 68,
+  "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+  "benefits": [
+    {
+      "title": "Natural Hazelnut Extract",
+      "description": "Infused with real roasted hazelnut essence—no artificial syrups."
+    },
+    {
+      "title": "150 mg Clean Caffeine",
+      "description": "Balanced energy boost per 200 ml bottle to power your workday."
+    },
+    {
+      "title": "Low-Calorie Indulgence",
+      "description": "Only 15 kcal per bottle with zero refined sugar."
+    }
+  ],
+  "ingredients": "Filtered Water, 100% Arabica Coffee (Chikmagalur), Natural Roasted Hazelnut Extract. No preservatives, no added sugar.",
+  "howToServe": [
+    "Serve chilled straight from the fridge (2–6°C).",
+    "Pour over ice cubes for a refreshing nutty finish.",
+    "Pairs amazingly with almond or oat milk for a café-style iced latte."
+  ],
+  "faqs": [
+    {
+      "question": "Is it sweetened with sugar or stevia?",
+      "answer": "Neither—it is unsweetened, with only natural hazelnut aroma for a subtle nutty finish."
+    },
+    {
+      "question": "Does it contain tree nuts?",
+      "answer": "It uses natural hazelnut extract; if you have a severe nut allergy, please consult your doctor."
+    },
+    {
+      "question": "How should I store unopened bottles?",
+      "answer": "Keep refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "question": "Is the caffeine level the same as Classic?",
+      "answer": "Yes, each 200 ml bottle has about 150 mg of caffeine."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Vikram S.",
+      "rating": 5,
+      "comment": "The hazelnut aroma is unreal without being overly sweet."
+    },
+    {
+      "author": "Meera D.",
+      "rating": 5,
+      "comment": "With oat milk this tastes better than my ₹350 café order."
+    },
+    {
+      "author": "Kabir T.",
+      "rating": 5,
+      "comment": "Ordered the 6-pack twice already. Zero bitterness."
+    }
+  ]
+}
