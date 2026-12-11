@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 227,
+    "output_tokens": 37,
+    "latency_s": 4.55,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days.",
+    "input_tokens": 225,
+    "output_tokens": 13,
+    "latency_s": 0.63,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 227,
+    "output_tokens": 24,
+    "latency_s": 5.31,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication, can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. \n\nIf you'd like, I can connect you to our support team for further assistance!",
+    "input_tokens": 234,
+    "output_tokens": 47,
+    "latency_s": 1.23,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 221,
+    "output_tokens": 19,
+    "latency_s": 1.02,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "My order hasn't arrived and this is ridiculous, where is my package?!",
+    "answer": "I'm sorry for the delay! Orders typically ship in 1–2 business days and deliver in 3–7 business days. Please share your order number, and I'll connect you with our support team right away.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0,
+    "source": "order-skip"
+  },
+  {
+    "question": "cold brew kitne din chalega kholne ke baad?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Make sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 233,
+    "output_tokens": 29,
+    "latency_s": 4.91,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "iska price kya hai aur discount code milega kya?",
+    "answer": "Hello! Daily Brew ke products ke prices yeh hain:\n\n- **Daily Brew Classic Cold Brew (200 ml × 6 pack):** ₹540 (MRP ₹600)\n- **Daily Brew Hazelnut Cold Brew (200 ml × 6 pack):** ₹570 (MRP ₹630)\n\nHaan, discount ke liye aap checkout par **BREW15** code use karke flat 15% discount pa sakte hain (active promotional periods ke dauran). Saath hi, ₹499 se upar ke sabhi orders par free shipping automatically apply hoti hai! \n\nKya main aapki isme kuch aur madad kar sakta hoon?",
+    "input_tokens": 260,
+    "output_tokens": 146,
+    "latency_s": 1.33,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "Do you have a physical cafe in Mumbai?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 226,
+    "output_tokens": 19,
+    "latency_s": 1.43,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew vs instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 229,
+    "output_tokens": 36,
+    "latency_s": 1.3,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "Is Daily Brew Classic Cold Brew vegan and sugar-free?",
+    "answer": "Yes! Daily Brew Classic Cold Brew is 100% vegan and has zero added sugar.",
+    "input_tokens": 263,
+    "output_tokens": 20,
+    "latency_s": 0.95,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "Can I heat up the cold brew or only drink it cold?",
+    "answer": "Yes, you can warm Daily Brew cold brew gently on a stove or in a microwave, though it is crafted to taste smoothest served chilled over ice.",
+    "input_tokens": 230,
+    "output_tokens": 31,
+    "latency_s": 1.13,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "My bottle leaked during delivery, what should I do?",
+    "answer": "If a bottle arrives damaged or leaked, please send a photo along with your order number to support@dailybrew.in within 48 hours of delivery to get a free replacement or a full refund.",
+    "input_tokens": 226,
+    "output_tokens": 41,
+    "latency_s": 1.05,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "Do you accept Cash on Delivery?",
+    "answer": "Yes, we accept Cash on Delivery (COD) for orders under ₹2,000.",
+    "input_tokens": 219,
+    "output_tokens": 20,
+    "latency_s": 5.3,
+    "source": "retrieval+llm"
+  },
+  {
+    "question": "How do I store coffee beans after opening?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 227,
+    "output_tokens": 21,
+    "latency_s": 1.03,
+    "source": "retrieval+llm"
+  }
+]

@@ -1,0 +1,3 @@
+id: kb-008
+topic: products
+text: Daily Brew Instant Coffee (50g jar) makes about 25 cups and dissolves in both hot and cold water or milk. Price is ₹249.

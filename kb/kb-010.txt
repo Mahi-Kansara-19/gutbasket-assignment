@@ -1,0 +1,3 @@
+id: kb-010
+topic: brewing
+text: Yes, you can warm Daily Brew cold brew gently on a stove or in a microwave, though it is crafted to taste smoothest served chilled over ice.

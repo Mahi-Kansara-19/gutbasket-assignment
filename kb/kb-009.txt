@@ -1,0 +1,3 @@
+id: kb-009
+topic: brewing
+text: To serve Daily Brew ready-to-drink cold brew, chill at 2–6°C, shake gently, and pour over ice. You can drink it black or add oat, almond, or dairy milk.
